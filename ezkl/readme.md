@@ -6,7 +6,8 @@ pip install -r requirements.txt
 cd ezkl
 ```
 
-### Generate model onnx representation (creates network.onnx)
+### Generate model onnx representation 
+creates network.onnx file
 
 ```
 python model.py
@@ -20,6 +21,7 @@ ezkl table -M network.onnx
 ```
 
 ### Create circuit configuration
+Creates settings.json file
 
 ```
 ezkl gen-settings -M network.onnx
@@ -30,14 +32,15 @@ ezkl gen-settings -M network.onnx
 SRS - structured reference string, a crucial component required for most zk-SNARK schemes. The SRS is created
 through a trusted setup procedure
 
+Creates kzg.srs file
+
 ```
 ezkl get-srs -S settings.json --srs-path=kzg.srs
 ```
 
-41509f380362a8d14401c5ae92073154922fe23e45459ce6f696f58607655db7
-
 ### Compile ONNX model
 
+Creates network.ezkl file
 ```
 RUST_LOG=trace ezkl compile-circuit -M network.onnx -S settings.json --compiled-circuit network.ezkl
 ```

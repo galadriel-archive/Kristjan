@@ -2,6 +2,7 @@ Code based on this [article](https://medium.com/@vid.kersic/demystifying-zkml-0f
 with bugfixes
 
 ```
+pip install -r requirements.txt
 cd ezkl
 ```
 

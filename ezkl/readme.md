@@ -76,3 +76,14 @@ ezkl verify --proof-path=model.proof --settings-path=settings.json --vk-path=vk.
 ```
 
 Should see "verified: true" 
+
+
+### To generate a solidity verifying contract (creates verif.sol)
+```
+ezkl create-evm-verifier --srs-path=kzg.srs --vk-path vk.key --sol-code-path verif.sol --settings-path=settings.json
+```
+
+The generated contract is completely crazy and impossible to understand what is going on..
+
+After deploying this can verify on-chain https://docs.ezkl.xyz/verifying_on-chain/
+

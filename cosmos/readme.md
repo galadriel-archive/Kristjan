@@ -77,6 +77,7 @@ minid query checkers get-game id1
 
 ```
 cd checkers
+ignite generate proto-go
 ignite chain serve
 ```
 ```
@@ -89,3 +90,17 @@ cd vue
 npm install
 npm run dev
 ```
+
+Create a singleton
+
+--no-message. If you omit it, Ignite CLI creates an sdk.Msg and an associated service whose purpose is to overwrite your SystemInfo object. However, your SystemInfo.NextId must be controlled/incremented by the application and not by a player sending a value of their own choosing. Ignite CLI still creates convenient getters.
+```
+ignite scaffold single systemInfo nextId:uint \
+    --module checkers \
+    --no-message
+
+```
+
+
+
+

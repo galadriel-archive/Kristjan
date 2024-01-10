@@ -8,7 +8,7 @@ make proto-gen
 
 Setup
 ```
-cd chain-minimal
+cd chain-minimal2
 make install
 make init
 minid start
@@ -75,4 +75,17 @@ minid query checkers get-game id1
 
 ## For ignite CLI
 
-TODO
+```
+cd checkers
+ignite chain serve
+```
+```
+checkersd status
+```
+
+For GUI
+```
+cd vue
+npm install
+npm run dev
+```

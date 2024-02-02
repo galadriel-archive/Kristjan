@@ -1,0 +1,7 @@
+node_modules
+data/download/**.txt
+!data/download/dummy.txt
+
+chroma_db
+venv
+chroma.log
